@@ -1,17 +1,12 @@
->**Note**: Please **fork** the current Udacity repository so that you will have a **remote** repository in **your** Github account. Clone the remote repository to your local machine. Later, as a part of the project "Post your Work on Github", you will push your proposed changes to the remote repository in your Github account.
+# US Bikeshare Data Analysis Pipeline
 
-### Date created
-Include the date you created this project and README file.
+## Description
+This data science project uses Python to explore and analyze structured data related to bike-share systems for three major cities: Chicago, New York City, and Washington.
 
-### Project Title
-Replace the Project Title
+## Installation & Requirements
+* Python 3
+* Pandas library
+* NumPy library
 
-### Description
-Describe what your project is about and what it does
-
-### Files used
-Include the files used
-
-### Credits
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
-
+## Credits
+Project created as part of the Udacity Programming for Data Science Nanodegree.
